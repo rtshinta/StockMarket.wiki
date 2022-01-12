@@ -22,6 +22,6 @@ Week 4-5: Adjust neural network / continue to collect data on news articles
 
 Week 6-7: Setup notifier using IFTTT to notify when significant price changes in stock market 
 
-Week 8-9: 
+Week 8-9: Try to automate trading bot to run constantly
 
-Week 10:  
+Week 10:  End of year
