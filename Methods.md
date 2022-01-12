@@ -8,6 +8,7 @@ Historical Data
 * Quarterly Reports for Balance Sheet
 * Quarterly Reports for Cash flow
 * Quarterly Reports for Earnings
+* Add sectors to neural network
 
 Sentiment Analysis
 * News articles from investing.com
